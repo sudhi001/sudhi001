@@ -20,13 +20,29 @@ I build systems end to end — Flutter and native mobile clients, the JVM/Go/Pyt
 
 Technical Architect at **[Stabilix Solutions](https://www.stabilix.com)** since 2013, working from Trivandrum, Kerala.
 
-> **Currently** — DartRosa, a Dart and Flutter port of the ODK XForms engine; HL7 v2 developer tooling in Rust; native-backed Flutter storage plugins and Go service libraries. Distributed through Homebrew and pub.dev.
+> **Currently** — [Melo](https://themelo.in), a free internet radio directory on iOS, Android, watch, TV and car; DartRosa, a Dart and Flutter port of the ODK XForms engine; HL7 v2 developer tooling in Rust; native-backed Flutter storage plugins and Go service libraries. Distributed through Homebrew and pub.dev.
 
 <br>
 
 ## Featured work
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+### [Melo — free internet radio, in the languages you speak](https://themelo.in)
+<sub>**Rust** server · **SwiftUI** (iOS, watchOS, tvOS, App Clip, widgets) · **Kotlin / Compose** (Android, Wear OS, Android Automotive) · SQLite</sub>
+
+[![Website](https://img.shields.io/badge/themelo.in-0F1722?style=flat-square&logo=googlechrome&logoColor=white)](https://themelo.in)
+[![App Store](https://img.shields.io/badge/App_Store-0D9488?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/app/melo-live-radio/id6814779246)
+[![Google Play](https://img.shields.io/badge/Google_Play-0284C7?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=in.sudhi.app.melo)
+
+A directory of **40,000+ live radio stations in 100+ languages**, plus podcasts, with one catalogue serving the website and native apps on every screen: phone, tablet, watch, TV, car (CarPlay and Android Auto) and widgets. Melo never hosts or rebroadcasts audio. Each device connects straight to the broadcaster.
+
+Built and run solo: a Rust + SQLite server for the site, API and full-text search across stations, podcasts and transcripts; Python tooling that harvests and verifies streams; and Fastlane release pipelines for both stores. **No ads and no tracking.** It counts requests, not people.
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
