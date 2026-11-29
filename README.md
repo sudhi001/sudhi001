@@ -20,7 +20,7 @@ I build systems end to end — Flutter and native mobile clients, the JVM/Go/Pyt
 
 Technical Architect at **[Stabilix Solutions](https://www.stabilix.com)** since 2013, working from Trivandrum, Kerala.
 
-> **Currently** — [Melo](https://themelo.in), a free internet radio directory on iOS, Android, watch, TV and car; DartRosa, a Dart and Flutter port of the ODK XForms engine; HL7 v2 developer tooling in Rust; native-backed Flutter storage plugins and Go service libraries. Distributed through Homebrew and pub.dev.
+> **Currently** — [Melo](https://themelo.in), a free internet radio directory on iOS, Android, watch, TV and car; DartRosa, a Dart and Flutter port of the ODK XForms engine; HL7 v2 developer tooling in Rust; [indus](https://github.com/sudhi001/indus), a Rust CLI for publishing to the Indus Appstore; native-backed Flutter storage plugins and Go service libraries. Distributed through Homebrew and pub.dev.
 
 <br>
 
@@ -136,6 +136,7 @@ Matched client and server halves of a single crypto contract — RSA/AES encrypt
 - [HL7_TO_JSON_WITH_FAST_API](https://github.com/sudhi001/HL7_TO_JSON_WITH_FAST_API) — HIPAA-conscious HL7 parsing service
 
 **Developer tooling**
+- [indus](https://github.com/sudhi001/indus) — Rust CLI for the Indus Appstore (PhonePe) developer API: upload APK/AAB/APKS builds and inspect apps from the terminal or CI (`cargo install indus-cli`)
 - [AndroidMacroBenchmarkViewer](https://github.com/sudhi001/AndroidMacroBenchmarkViewer) — visualise Android macrobenchmark output in the browser
 - [logger_server](https://github.com/sudhi001/logger_server) — remote logging console for mobile developers
 - [SFormUI](https://github.com/sudhi001/sfromui) — React form-wizard UI generated from JSON
