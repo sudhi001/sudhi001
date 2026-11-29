@@ -20,7 +20,7 @@ I build systems end to end — Flutter and native mobile clients, the JVM/Go/Pyt
 
 Technical Architect at **[Stabilix Solutions](https://www.stabilix.com)** since 2013, working from Trivandrum, Kerala.
 
-> **Currently** — [Melo](https://themelo.in), a free internet radio directory on iOS, Android, watch, TV and car; DartRosa, a Dart and Flutter port of the ODK XForms engine; HL7 v2 developer tooling in Rust; [indus](https://github.com/sudhi001/indus), a Rust CLI for publishing to the Indus Appstore; native-backed Flutter storage plugins and Go service libraries. Distributed through Homebrew and pub.dev.
+> **Currently** — [Melo](https://themelo.in), a free internet radio directory on iOS, Android, watch, TV and car; DartRosa, a Dart and Flutter port of the ODK XForms engine; HL7 v2 developer tooling in Rust; [indus](https://github.com/sudhi001/indus), a Rust CLI for releasing apps to the PhonePe Appstore; native-backed Flutter storage plugins and Go service libraries. Distributed through Homebrew, crates.io and pub.dev.
 
 <br>
 
@@ -122,6 +122,25 @@ Matched client and server halves of a single crypto contract — RSA/AES encrypt
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [indus](https://github.com/sudhi001/indus)
+<sub>**Rust** · command-line tool · MIT</sub>
+
+[![crates.io](https://img.shields.io/crates/v/indus-cli?style=flat-square&logo=rust&logoColor=white&color=0D9488)](https://crates.io/crates/indus-cli)
+[![release](https://img.shields.io/github/v/release/sudhi001/indus?style=flat-square&color=0284C7)](https://github.com/sudhi001/indus/releases/latest)
+
+Releases Android apps to the **PhonePe Appstore** (formerly Indus Appstore) from the terminal or CI, in the spirit of App Store Connect tooling. It uploads APK, AAB and APKS builds, edits listing titles and descriptions in Indian languages, lists versions and APKs, and cancels reviews. It covers the store's full developer API.
+
+Keys live in the OS keychain, output is table/JSON/Markdown, and exit codes are CI-friendly.
+
+```sh
+brew install sudhi001/tap/indus
+```
+
+</td>
+</tr>
 </table>
 
 <details>
@@ -136,7 +155,6 @@ Matched client and server halves of a single crypto contract — RSA/AES encrypt
 - [HL7_TO_JSON_WITH_FAST_API](https://github.com/sudhi001/HL7_TO_JSON_WITH_FAST_API) — HIPAA-conscious HL7 parsing service
 
 **Developer tooling**
-- [indus](https://github.com/sudhi001/indus) — Rust CLI for the Indus Appstore (PhonePe) developer API: upload APK/AAB/APKS builds and inspect apps from the terminal or CI (`cargo install indus-cli`)
 - [AndroidMacroBenchmarkViewer](https://github.com/sudhi001/AndroidMacroBenchmarkViewer) — visualise Android macrobenchmark output in the browser
 - [logger_server](https://github.com/sudhi001/logger_server) — remote logging console for mobile developers
 - [SFormUI](https://github.com/sudhi001/sfromui) — React form-wizard UI generated from JSON
